@@ -46,7 +46,7 @@ const socials = [
   {
     icon: InstagramIcon,
     label: 'Instagram',
-    href: 'https://www.instagram.com/praatik.v/',
+    href: 'https://www.instagram.com/ptkver/',
     hoverColor: 'group-hover:text-pink-500',
   },
   {
